@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Profile</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f4f9; text-align: center; padding-top: 80px; }
+  .card { background: white; display: inline-block; padding: 40px 60px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+  h1 { color: #2c3e50; }
+  p { font-size: 18px; color: #555; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Lovepreet Singh</h1>
+    <p><strong>College:</strong>Ambala College Of Engineering and Applied Research</p>
+    <p><strong>Branch:</strong>Computer Science and Engineering</p>
+    <p><strong>Email:</strong>lovepreetsingh@gmail.com</p>
+    <p><strong>Date:</strong> <span id="date"></span></p>
+  </div>
+  <script>
+    document.getElementById("date").innerText = new Date().toLocaleDateString();
+  </script>
+</body>
+</html>
